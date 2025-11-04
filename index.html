@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Monthly Habit Tracker</title>
+  <style>
+    :root {
+      --bg-light: #fdfdfd;
+      --bg-dark: #1f1f1f;
+      --shadow-light: rgba(0, 0, 0, 0.1);
+      --shadow-dark: rgba(255, 255, 255, 0.1);
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 40px 20px;
+      background-color: var(--bg-light);
+      display: flex;
+      justify-content: center;
+      transition: background 0.3s ease;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      max-width: 1600px;
+    }
+
+    iframe {
+      width: 300px;
+      height: 420px;
+      border: none;
+      border-radius: 14px;
+      box-shadow: 0 3px 10px var(--shadow-light);
+      transition: all 0.3s ease;
+    }
+
+    iframe:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 5px 16px var(--shadow-light);
+    }
+
+    /* 🌙 자동 다크모드 감지 */
+    @media (prefers-color-scheme: dark) {
+      body {
+        background-color: var(--bg-dark);
+      }
+      iframe {
+        box-shadow: 0 3px 10px var(--shadow-dark);
+      }
+      iframe:hover {
+        box-shadow: 0 5px 16px var(--shadow-dark);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <iframe src="https://apption.co/embeds/812e39a9" loading="eager"></iframe>
+    <iframe src="https://apption.co/embeds/e85e61c2" loading="eager"></iframe>
+    <iframe src="https://apption.co/embeds/9019a602" loading="eager"></iframe>
+    <iframe src="https://apption.co/embeds/3353afa1" loading="eager"></iframe>
+    <iframe src="https://apption.co/embeds/d8ae2399" loading="eager"></iframe>
+  </div>
+</body>
+</html>
